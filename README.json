@@ -84,11 +84,11 @@
             "id": 29028775,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-29T09:00:23Z",
-            "open_issues": 1504,
+            "last_commit": "2026-11-30T10:27:08Z",
+            "open_issues": 1507,
             "owner": "react",
             "repo": "react-native",
-            "stars": 127024,
+            "stars": 127026,
             "topics": [
               "android",
               "app-framework",
@@ -118,7 +118,7 @@
             "open_issues": 45,
             "owner": "fbsamples",
             "repo": "f8app",
-            "stars": 13865,
+            "stars": 13864,
             "topics": []
           },
           "first_seen": "2026-08-28T13:35:01.284Z"
@@ -475,7 +475,7 @@
                 "open_issues": 14,
                 "owner": "oblador",
                 "repo": "react-native-vector-icons",
-                "stars": 17932,
+                "stars": 17934,
                 "topics": [
                   "icon",
                   "icon-pack",
@@ -508,7 +508,7 @@
                 "open_issues": 335,
                 "owner": "aksonov",
                 "repo": "react-native-router-flux",
-                "stars": 8904,
+                "stars": 8906,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:35:01.284Z"
@@ -620,7 +620,7 @@
                 "open_issues": 779,
                 "owner": "leecade",
                 "repo": "react-native-swiper",
-                "stars": 10472,
+                "stars": 10475,
                 "topics": [
                   "react",
                   "react-native",
@@ -928,7 +928,7 @@
                 "open_issues": 86,
                 "owner": "invertase",
                 "repo": "react-native-material-design",
-                "stars": 3118,
+                "stars": 3117,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:35:01.284Z"
@@ -1200,11 +1200,11 @@
             "id": 37153337,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T16:20:16Z",
-            "open_issues": 40,
+            "last_commit": "2026-11-30T10:49:05Z",
+            "open_issues": 41,
             "owner": "necolas",
             "repo": "react-native-web",
-            "stars": 22162,
+            "stars": 22163,
             "topics": [
               "cross-platform",
               "css-in-js",
@@ -1245,7 +1245,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T09:39:33.422Z",
+    "last_updated": "2026-11-30T10:49:10.021Z",
     "original_repository_info": {
       "archived": false,
       "description": "React Native 学习资源精选仓库(汇聚知识，分享精华)汇集了各类react-native学习资料、工具、组件、开源App、资源下载、以及相关新闻等，只求精不求全。",
