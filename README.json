@@ -84,11 +84,11 @@
             "id": 29028775,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-30T10:27:08Z",
-            "open_issues": 1507,
+            "last_commit": "2026-12-01T16:23:25Z",
+            "open_issues": 1506,
             "owner": "react",
             "repo": "react-native",
-            "stars": 127026,
+            "stars": 127033,
             "topics": [
               "android",
               "app-framework",
@@ -398,7 +398,7 @@
             "open_issues": 10,
             "owner": "poberwong",
             "repo": "react-native-gank",
-            "stars": 678,
+            "stars": 677,
             "topics": []
           },
           "first_seen": "2026-08-28T13:35:01.284Z"
@@ -475,7 +475,7 @@
                 "open_issues": 14,
                 "owner": "oblador",
                 "repo": "react-native-vector-icons",
-                "stars": 17934,
+                "stars": 17935,
                 "topics": [
                   "icon",
                   "icon-pack",
@@ -1048,7 +1048,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2024-05-03T15:45:02Z",
-            "open_issues": 125,
+            "open_issues": 124,
             "owner": "gcanti",
             "repo": "tcomb-form-native",
             "stars": 3114,
@@ -1125,10 +1125,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-24T01:27:39Z",
-                "open_issues": 17,
+                "open_issues": 19,
                 "owner": "reduxjs",
                 "repo": "redux",
-                "stars": 61428,
+                "stars": 61430,
                 "topics": [
                   "redux"
                 ]
@@ -1200,11 +1200,11 @@
             "id": 37153337,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T10:49:05Z",
-            "open_issues": 41,
+            "last_commit": "2026-12-01T16:35:38Z",
+            "open_issues": 43,
             "owner": "necolas",
             "repo": "react-native-web",
-            "stars": 22163,
+            "stars": 22161,
             "topics": [
               "cross-platform",
               "css-in-js",
@@ -1245,7 +1245,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T10:49:10.021Z",
+    "last_updated": "2026-12-01T18:20:50.578Z",
     "original_repository_info": {
       "archived": false,
       "description": "React Native 学习资源精选仓库(汇聚知识，分享精华)汇集了各类react-native学习资料、工具、组件、开源App、资源下载、以及相关新闻等，只求精不求全。",
