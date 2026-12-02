@@ -84,11 +84,11 @@
             "id": 29028775,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-12-01T16:23:25Z",
-            "open_issues": 1506,
+            "last_commit": "2026-12-02T22:29:20Z",
+            "open_issues": 1522,
             "owner": "react",
             "repo": "react-native",
-            "stars": 127033,
+            "stars": 127035,
             "topics": [
               "android",
               "app-framework",
@@ -118,7 +118,7 @@
             "open_issues": 45,
             "owner": "fbsamples",
             "repo": "f8app",
-            "stars": 13864,
+            "stars": 13863,
             "topics": []
           },
           "first_seen": "2026-08-28T13:35:01.284Z"
@@ -475,7 +475,7 @@
                 "open_issues": 14,
                 "owner": "oblador",
                 "repo": "react-native-vector-icons",
-                "stars": 17935,
+                "stars": 17936,
                 "topics": [
                   "icon",
                   "icon-pack",
@@ -620,7 +620,7 @@
                 "open_issues": 779,
                 "owner": "leecade",
                 "repo": "react-native-swiper",
-                "stars": 10475,
+                "stars": 10476,
                 "topics": [
                   "react",
                   "react-native",
@@ -853,7 +853,7 @@
                 "open_issues": 83,
                 "owner": "crazycodeboy",
                 "repo": "react-native-easy-toast",
-                "stars": 1145,
+                "stars": 1144,
                 "topics": [
                   "react-native",
                   "react-native-toast",
@@ -1020,7 +1020,7 @@
             "open_issues": 377,
             "owner": "GeekyAnts",
             "repo": "NativeBase",
-            "stars": 20363,
+            "stars": 20366,
             "topics": [
               "android",
               "hacktoberfest",
@@ -1200,8 +1200,8 @@
             "id": 37153337,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T16:35:38Z",
-            "open_issues": 43,
+            "last_commit": "2026-12-02T13:50:00Z",
+            "open_issues": 40,
             "owner": "necolas",
             "repo": "react-native-web",
             "stars": 22161,
@@ -1245,7 +1245,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T18:20:50.578Z",
+    "last_updated": "2026-12-02T23:35:43.556Z",
     "original_repository_info": {
       "archived": false,
       "description": "React Native 学习资源精选仓库(汇聚知识，分享精华)汇集了各类react-native学习资料、工具、组件、开源App、资源下载、以及相关新闻等，只求精不求全。",
@@ -1257,7 +1257,7 @@
       "open_issues": 10,
       "owner": "crazycodeboy",
       "repo": "react-native-awesome",
-      "stars": 1815,
+      "stars": 1816,
       "topics": [
         "react-native",
         "react-native-lesson",
